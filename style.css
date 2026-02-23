@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f3f2f1;
+    color: #2d2d2d;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 60px;
+    background: #ffffff;
+    border-bottom: 1px solid #ddd;
+}
+
+.left-nav {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #003a9b;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+    margin-right: 20px;
+    padding-bottom: 8px;
+}
+
+nav a.active {
+    border-bottom: 3px solid #2557a7;
+}
+
+nav a:hover {
+    color: #2557a7;
+}
+
+.right-nav {
+    font-size: 14px;
+}
+
+.signin {
+    color: #2557a7;
+    text-decoration: none;
+}
+
+.divider {
+    margin: 0 10px;
+    color: #aaa;
+}
+
+/* SEARCH BAR */
+.search-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background: #fff;
+    padding: 10px;
+    border-radius: 40px;
+    width: 65%;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    padding: 10px;
+}
+
+.input-group input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 15px;
+    margin-left: 8px;
+}
+
+.material-icons {
+    color: #555;
+}
+
+.vertical-line {
+    width: 1px;
+    height: 30px;
+    background: #ddd;
+}
+
+.find-btn {
+    background: #2557a7;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.find-btn:hover {
+    background: #1e4b8f;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    margin-top: 70px;
+}
+
+.big-logo {
+    font-size: 90px;
+    color: #003a9b;
+    font-weight: bold;
+}
+
+.hero h2 {
+    margin-top: 20px;
+    font-size: 28px;
+}
+
+.hero p {
+    margin-top: 15px;
+    font-size: 16px;
+    color: #555;
+}
+
+.start-btn {
+    margin-top: 30px;
+    padding: 14px 40px;
+    background: #2557a7;
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.start-btn:hover {
+    background: #1e4b8f;
+}
+
+/* BOTTOM TEXT */
+.bottom-text {
+    text-align: center;
+    margin-top: 80px;
+    font-size: 14px;
+}
+
+.bottom-text a {
+    color: #2557a7;
+    text-decoration: none;
+}
